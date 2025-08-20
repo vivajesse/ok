@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>college sports league</title>
+    <link rel="stylesheet" href="style.css" />
+  
+    <style>
+    /* Responsive Navbar */
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.5rem 1rem;
+      background: #333;
+      color: #fff;
+    }
+    .navbar .logo {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    .navbar .nav-links {
+      display: flex;
+      gap: 1rem;
+    }
+    .navbar .nav-links a {
+      color: #fff;
+      text-decoration: none;
+    }
+    .navbar .menu-toggle {
+      display: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .navbar .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #333;
+        margin-top: 0.5rem;
+      }
+      .navbar .nav-links.active {
+        display: flex;
+      }
+      .navbar .menu-toggle {
+        display: block;
+      }
+    }
+    </style>
+    
+</head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="logo">
+        <img src="logo.png" alt="college sports league Logo" />
+        <span><b>college sports league</b></span>
+      </div>
+
+      <header>
+        <div class="menu-toggle" id="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <nav id="nav">
+          <a href="schools-volleyball.html">Schools Volleyball</a>
+          <a href="schools-basketball.html">Schools Basketball</a>
+          <a href="schools-football.html">Schools Football</a>
+        </nav>
+      </header>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+      <h1>The future of the game is here...</h1>
+
+      <div class="image-container">
+        <div class="main-image">
+          <img src="soccer1.jpg" alt="Soccer player" />
+          <div class="shield-icon">🛡️</div>
+        </div>
+        <div class="small-image">
+          <img src="soccer2.jpeg" alt="Muddy soccer player" />
+        </div>
+      </div>
+
+      <section class="info-section">
+        <div class="info-content">
+          <h2>Our Commitment</h2>
+          <p>
+            We remain dedicated to delivering outstanding results with precision
+            and care. Our approach ensures every project is handled with
+            integrity, consistency, and a focus on lasting impact. We believe in
+            building strong relationships and maintaining transparency at every
+            stage of the process.
+          </p>
+        </div>
+      </section>
+
+      <!-- Sports Cards Section -->
+      <section class="sports-section">
+        <div class="card">
+          <h2>Schools Basketball</h2>
+          <a href="schools-basketball.html" class="btn">Games</a>
+        </div>
+        <div class="card">
+          <h2>Schools Football</h2>
+          <a href="schools-football.html" class="btn">Games</a>
+        </div>
+        <div class="card">
+          <h2>Schools volleyball</h2>
+          <a href="schools-volleyball.html" class="btn">Games</a>
+        </div>
+      </section>
+    </main>
+    <!-- Star Players Section -->
+    <section class="star-players">
+      <div class="content">
+        <h2>Our Star Players</h2>
+        <p>
+          Meet the legends of inspire victory, teamwork, and excellence both on
+          and off the field.
+        </p>
+        <a href="players.html"> <button>View Players</button></a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <h3>@collegesportsleague</h3>
+        <p>
+          Providing the latest updates and news from our club, keeping our fans
+          informed and connected.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

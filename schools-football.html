@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Schools Football Fixtures</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f9;
+        margin: 0;
+        padding: 0;
+      }
+      .fixture-card {
+        max-width: 600px;
+        margin: 20px auto;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+      .fixture-header {
+        background: #004d40;
+        color: #fff;
+        padding: 15px;
+        font-size: 18px;
+        font-weight: bold;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .view-all {
+        background: linear-gradient(90deg, #2196f3, #00bcd4);
+        color: white;
+        padding: 5px 12px;
+        border-radius: 15px;
+        font-size: 14px;
+        cursor: pointer;
+        border: none;
+        transition: 0.3s;
+      }
+      .view-all:hover {
+        opacity: 0.85;
+      }
+      .match {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        border-bottom: 1px solid #ddd;
+      }
+      .team {
+        text-align: center;
+        width: 45%;
+      }
+      .team img {
+        width: 50px;
+        margin-bottom: 8px;
+      }
+      .details {
+        text-align: center;
+        padding: 10px;
+        background: #f9f9f9;
+        font-size: 14px;
+      }
+      .highlight {
+        font-weight: bold;
+      }
+      .extra-matches {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="fixture-card">
+      <div class="fixture-header">
+        <span>Football Fixtures</span>
+        <button class="view-all" onclick="toggleMatches()">View All</button>
+      </div>
+
+      <!-- First 2 matches -->
+      <div class="match">
+        <div class="team">
+          <img src="m (6).jpg" alt="team shirt" />
+          <div>Lincoln High</div>
+          <small>Boys-U18 | Home</small>
+        </div>
+        <div class="vs">VS</div>
+        <div class="team">
+          <img src="m (7).jpg" alt="team shirt" />
+          <div>Riverside Academy</div>
+          <small>Boys-U18 | Away</small>
+        </div>
+      </div>
+      <div class="details">
+        on <span class="highlight">Friday, 22 August</span> at
+        <span class="highlight">17:00</span>
+      </div>
+
+      <div class="match">
+        <div class="team">
+          <img src="m (8).jpg" alt="team shirt" />
+          <div>Meadowbrook College</div>
+          <small>Girls-U16 | Away</small>
+        </div>
+        <div class="vs">VS</div>
+        <div class="team">
+          <img src="m (9).jpg" alt="team shirt" />
+          <div>Westwood School</div>
+          <small>Girls-U16 | Home</small>
+        </div>
+      </div>
+      <div class="details">
+        on <span class="highlight">Saturday, 23 August</span> at
+        <span class="highlight">15:30</span>
+      </div>
+
+      <!-- Extra matches hidden -->
+      <div class="extra-matches" id="extraMatches">
+        <div class="match">
+          <div class="team">
+            <img src="m (10).jpg" />
+            <div>School A</div>
+          </div>
+          <div class="vs">VS</div>
+          <div class="team">
+            <img src="m (11).jpg" />
+            <div>School B</div>
+          </div>
+        </div>
+        <div class="details">
+          on <span class="highlight">24 August</span> at
+          <span class="highlight">11:00</span>
+        </div>
+
+        <div class="match">
+          <div class="team">
+            <img src="m (12).jpg" />
+            <div>School C</div>
+          </div>
+          <div class="vs">VS</div>
+          <div class="team">
+            <img src="m (14).jpg" />
+            <div>School D</div>
+          </div>
+        </div>
+        <div class="details">
+          on <span class="highlight">26 August</span> at
+          <span class="highlight">13:00</span>
+        </div>
+
+        <!-- Add 5 more same way -->
+      </div>
+    </div>
+
+    <script>
+      function toggleMatches() {
+        const extra = document.getElementById("extraMatches");
+        const btn = document.querySelector(".view-all");
+        if (extra.style.display === "block") {
+          extra.style.display = "none";
+          btn.textContent = "View All";
+        } else {
+          extra.style.display = "block";
+          btn.textContent = "Hide";
+        }
+      }
+    </script>
+  </body>
+</html>
